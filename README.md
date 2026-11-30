@@ -80,9 +80,10 @@ cc -Wall -Wextra -Werror main.c -L. -lft -o program
 - Man
 - Google
 - https://42-cursus.gitbook.io/guide/0-rank-00/libft
+- Frien :D
 
 ## Author
 
 **Login:** doallard
 
-**School:** 42
+**School:** 42 Le Havre
